@@ -1,0 +1,2 @@
+This project is a basic HTML and CSS webpage.
+It demonstrates simple structure and styling.
